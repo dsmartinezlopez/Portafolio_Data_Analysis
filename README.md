@@ -92,21 +92,7 @@ Feel free to explore the projects below to see how I apply these tools to real-w
 
 ### Power BI: 
 
-####  - **Project 1:**  [Dashboard Logistic - En desarrollo]
-
-
-  **Goal:**
-  
-  **Description:** 
-  
-  **Skills:** Data Visualization, Data Manipulation, Storytelling.
-  
-  **Technology:** `DAX`, `Power Query`, `Power Pivot`, `M`.
-
-  **Conclusion:** 
-
-
-####  - **Project 2:** [Dashboard Icfes Saber Pro](https://app.powerbi.com/reportEmbed?reportId=04096993-7891-49ff-a53f-fd1347cb9463&autoAuth=true&ctid=9beae17e-8578-4f6a-8785-4a33c4bcbda5)
+####  - **Project 1:** [Dashboard Icfes Saber Pro](https://app.powerbi.com/reportEmbed?reportId=04096993-7891-49ff-a53f-fd1347cb9463&autoAuth=true&ctid=9beae17e-8578-4f6a-8785-4a33c4bcbda5)
  
    
   **Goal:** Use Data Analysis for:
