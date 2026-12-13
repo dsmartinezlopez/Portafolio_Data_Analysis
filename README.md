@@ -75,7 +75,7 @@ Feel free to explore the projects below to see how I apply these tools to real-w
   
   **Skills:** 
   
-  **Technology:** `MS SQL Server`, `T-SQL`
+  **Technology:** `MS SQL Server`, `T-SQL`, `Tableau`
 
   **Conclusion:** 
 
