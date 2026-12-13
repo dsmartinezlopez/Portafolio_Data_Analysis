@@ -73,7 +73,7 @@ Feel free to explore the projects below to see how I apply these tools to real-w
 
   ![Schema](schema_project_3.png)
   
-  **Skills:** 
+  **Skills:** DDL (Data Definition Language), DML (Data Manipulation Language), PIVOT, temporal views, CTE's, sub-query's.
   
   **Technology:** `MS SQL Server`, `T-SQL`, `Tableau`
 
